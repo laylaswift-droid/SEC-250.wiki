@@ -23,3 +23,4 @@ Explain and discuss 5 ways to secure communications and systems to someone who i
 
 ## **Legal** **Analysis** **of** **WannaCry**
 
+[Marcus Hutchins Legal Analysis](https://docs.google.com/presentation/d/13lGWXBRhL6lgRjznR0OuCOMo_J7d-eOY/edit?usp=drive_link&ouid=105433708443993343912&rtpof=true&sd=true)
