@@ -79,11 +79,11 @@ THIS MEANS ANY TYPE OF ACCESS TO INFO NEEDS TO BE PROTECTED!
 3. RBAC(Role-Based Access Control): common and based on job role or function
 4. ABAC(Attribute-Based Access Control): who you are, what you are doing, where you are; policy-driven
 
-# **Implementation**
+# _Implementation_
 -Access Control List (ACL): determines which users and processes are allowed access
 -File System Permissions operate as an ACL (Read, Write, modify/execute)
 
-# **Network** **ACL**
+# _Network_ _ACL_
 -Acts as a network filter to filter out undesired traffic
 -Not as sophisticated as a firewall or other network security devices
 -As simple as permitting or denying hosts inside the organizational network
