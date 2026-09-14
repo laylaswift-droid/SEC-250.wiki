@@ -2,18 +2,20 @@
 
 ### **Countermeasures**
 1. Completeness of Inputs: Ensures nothing important is missing 
--Data in Transmission: Ensures data was not lost or altered
--Data in Storage: Ensures that data remains accurate, unaltered, and consistent over time
 
-2. Correctness of Updates: Ensures update(s) applied the correct values
+2. Correctness of Inputs: Ensures present data is valid and safe
 
-3. Correctness of Inputs: Ensures present data is valid and safe
+3. Completeness in Processing: Ensures the system performed all the steps
 
-4. Completeness in Processing: Ensures the system performed all the steps
+4. Correctness in Processing: Ensures the system performed the steps correctly
 
-5. Correctness in Processing: Ensures the system performed the steps correctly
+5. Completeness of Updates: Ensures all updates occurred everywhere they should
 
-6. Completeness of Updates: Ensures all updates occurred everywhere they should
+6. Correctness of Updates: Ensures update(s) applied the correct values
+
+7. Preservation of Integrity of Data in Storage: Ensures that data remains accurate, unaltered, and consistent over time
+
+8. Preservation of Integrity of Data in Transmission: Ensures data was not lost or altered
 
 ### **Web** **Browsers,** **Servers,** **&** **Apps**
 
