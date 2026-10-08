@@ -72,7 +72,7 @@ Computer programs take inputs and does computations on them. Modern programs cal
 * Log off once done with a Web Application
 * Authenticate and Encrypt (Digital Certificates and TLS)
 
-[Web Security Lab(https://docs.google.com/document/d/1eLZjjXkHsNscgF9wEWKvfa4CEm967RDkzntAjodik5E/edit?usp=drive_link)
+[Web Security Lab](https://docs.google.com/document/d/1eLZjjXkHsNscgF9wEWKvfa4CEm967RDkzntAjodik5E/edit?usp=drive_link)
 
 
 
