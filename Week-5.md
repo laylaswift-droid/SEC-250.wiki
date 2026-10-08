@@ -62,5 +62,5 @@
 
 
 
-[Steganography Lab](https://github.com/laylaswift-droid/SEC-250/blob/main/LSwift%20Steganography_Lab001.docx)
-[Backdoor Lab](https://docs.google.com/document/d/1jLXmfEGO5e0TVULaaKL-p6evm2GJOlrPiBUfw_m7BI8/edit?usp=drive_link)
+* [Steganography Lab](https://github.com/laylaswift-droid/SEC-250/blob/main/LSwift%20Steganography_Lab001.docx)
+* [Backdoor Lab](https://docs.google.com/document/d/1jLXmfEGO5e0TVULaaKL-p6evm2GJOlrPiBUfw_m7BI8/edit?usp=drive_link)
