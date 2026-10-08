@@ -1,4 +1,7 @@
 ## **Cryptography**
+* Encryption: mainly used to protect confidentiality of data but that's not all...
+ * Can be used for integrity and authentication
+* Review some of the cryptographic methods of the past (Scytale, Caesar Cipher, Vigenere Cipher, Jefferson Disks, Enigma, etc.)
 
 
 
