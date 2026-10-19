@@ -21,13 +21,13 @@
  * MAN (Metropolitan Area Network): The entire city of Burlington
 
 * OSI Model:
-7. Application layer
-6. Presentation layer
-5. Session layer
-4. Transport layer
-3. Network layer
-2. Data Link layer
 1. Physical layer
+2. Data Link layer
+3. Network layer
+4. Transport layer
+5. Session layer
+6. Presentation layer
+7. Application layer
 
 Network threats:
 * Internal: out of date security, employees
