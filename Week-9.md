@@ -72,6 +72,6 @@ Common Terms:
 * Change all default configurations!
 * Create and enforce clear and appropriate security policies (ex: password requirements), User/employee training (ex: avoid phishing emails)
 
-
+[Nmap Lab](https://docs.google.com/document/d/1kYXRQSiIbEZ6mGtEZ0YiX-E5Bd4LHO_2sz60DOAor70/edit?usp=drive_link)
 
 
