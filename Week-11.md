@@ -7,7 +7,7 @@
 1. Category 1: Defined by the time delay between current and saved data (Online Backups, Near-line Backups, Offline Backups)
  * Offline backups can help ensure that online attacks targeting data have no loss.
 2. Category 2: Defined by what data is saved (Full Backups, Incremental Backups, Differential Backups)
-![alt](https://docs.google.com/presentation/d/1liCByKUqJXd6VRgxxvJAJpdto9IgF9bLBmHqOvHJOMA/edit?slide=id.g3cae5befc9e_0_252#slide=id.g3cae5befc9e_0_252)
+ * SEE SLIDE 4 FROM MOD 11
 3. Category 3: Defined by the location of where these backups are stored (On-site storage, Off-site Storage)
  * Off-site backups can help ensure that data still exists if an incident involving the physical security occurs.
 4. Category 4: Defined by the extent of automation of the backups (Highly Automated, Scheduled and Automated, Manual Backups)
@@ -97,3 +97,6 @@
  * Having set time frames for backups and restoration as they can take a while to complete
 
 ### Cloud Computing
+ * SEE SLIDE 18 + FROM MOD 11
+ * Cloud Security: Cloud apps/data require lots of trust, privacy, and Service Level Agreements (SLAs) 
+(patching & hardening, encryption, logging & auditing, access controls, internet facing apps)
