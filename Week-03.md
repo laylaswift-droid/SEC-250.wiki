@@ -74,6 +74,6 @@ Computer programs take inputs and does computations on them. Modern programs cal
 
 * [Web Security Lab](https://docs.google.com/document/d/1eLZjjXkHsNscgF9wEWKvfa4CEm967RDkzntAjodik5E/edit?usp=drive_link)
 * [Backdoor Lab](https://docs.google.com/document/d/1jLXmfEGO5e0TVULaaKL-p6evm2GJOlrPiBUfw_m7BI8/edit?usp=drive_link)
-
+* [Steganography](https://docs.google.com/document/d/1bzpS5RTICVzQDGHrhRuuqDZiel7ceFCT/edit?usp=drive_link&ouid=105433708443993343912&rtpof=true&sd=true)
 
 
