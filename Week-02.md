@@ -104,8 +104,8 @@ THIS MEANS ANY TYPE OF ACCESS TO INFO NEEDS TO BE PROTECTED!
 3. Comprised of People, Processes & Tech to manage user ID and access
 4. Provides correct info to the right user at the right time.
 
-[Access Control Lab 1](https://docs.google.com/document/d/1-Z-ZMHvcf0fNPzdaR3evxXT2nj8e2o4YsdqU_Rk5onI/edit?usp=sharing)
-[Access Control Lab 2](https://docs.google.com/document/d/1Lhqcd7ckRiSgByILlQ-kf4vr0ZsE4xBbAtelBlUy4bw/edit?usp=drive_link)
+* [Access Control Lab 1](https://docs.google.com/document/d/1-Z-ZMHvcf0fNPzdaR3evxXT2nj8e2o4YsdqU_Rk5onI/edit?usp=sharing)
+* [Access Control Lab 2](https://docs.google.com/document/d/1Lhqcd7ckRiSgByILlQ-kf4vr0ZsE4xBbAtelBlUy4bw/edit?usp=drive_link)
 
 
 
