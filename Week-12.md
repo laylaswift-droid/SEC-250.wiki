@@ -57,4 +57,19 @@
  * Smoke Activated Alarm (Photoelectric)
  * Heat-Activated Alarm
  * Pre-Defined Temperature Sensors (more sensitive == more false positives)
+* Sprinklers
+1. Wet Pipe: pipes always contain water
+2. Dry Pipe: do not contain water until pressure in pipes is reduced
+3. Pre-Action: water not released immediately
+4. Deluge: wide heads to release large volumes of water
+* Locks: devices used to delay...
+1. Mechanical
+ * Warded: basic padlock, easiest to pick
+ * Tumbler: more parts(pin uses cylinders, pins and springs; wafer uses flat wafers in place of pins
+2. Combination 
+3. Programmable
+ * Delay
+ * Override
+ * Master Keying
+ * Hostage Alarm
 
