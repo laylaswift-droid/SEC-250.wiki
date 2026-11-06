@@ -72,8 +72,8 @@ Common Terms:
 * Change all default configurations!
 * Create and enforce clear and appropriate security policies (ex: password requirements), User/employee training (ex: avoid phishing emails)
 
-[Nmap Lab](https://github.com/laylaswift-droid/SEC-250/blob/main/Nmap%20Lab.docx)
-
+* [Nmap Lab](https://github.com/laylaswift-droid/SEC-250/blob/main/Nmap%20Lab.docx)
+* [Network Security Lab](https://docs.google.com/document/d/1U5ik1BFJyQyqi_tL6rhHF_-Uc8TAIdtH/edit?usp=drive_link&ouid=105433708443993343912&rtpof=true&sd=true)
 
 
 
