@@ -62,7 +62,8 @@
 2. Dry Pipe: do not contain water until pressure in pipes is reduced
 3. Pre-Action: water not released immediately
 4. Deluge: wide heads to release large volumes of water
-* Locks: devices used to delay...
+### Locks: devices used to delay...
+* Types
 1. Mechanical
  * Warded: basic padlock, easiest to pick
  * Tumbler: more parts(pin uses cylinders, pins and springs; wafer uses flat wafers in place of pins
@@ -72,4 +73,35 @@
  * Override
  * Master Keying
  * Hostage Alarm
-
+* Administrative Responsibilities: manage and log key ownership (especially master and sub-master keys)
+* Circumventing Locks
+1. Tension Wrench: provides tension to the cylinder
+2. Raking: lock pick pushed in the back of the lock, then slid out with upward pressure
+3. Lock Bumping: bump key forces pins open
+### Personnel Access Controls
+* Common Types: ID Badge, Password and PINs, Smart Cards, Biometric
+* Biometrics: can be faulty, so best as a multifactor approach
+1. Biometric Authentication: can be expensive but useful (voice recognition, signature patterns, body scans like fingerprint/facial/eye/voice)
+2. Biometric Implementation: a good biometric is unique, repeatable, accessible, universal, and acceptable.
+### Fences for Security
+1. Height Matters
+ * 3-4 ft: deters casual trespasser
+ * 6-7 ft: too high to climb easily
+ * 8+ ft: deters most folks
+2. Tops tilted in vs. out
+3. Types of Gates:
+ * Class I: Residential
+ * Class II: Commercial usage; general public access
+ * Class III: Industrial; limited access is expected
+ * Class IV: Restricted access
+### Lights
+* Brighter areas are better for security. Make lights overlap to brighten entire area. Direct light towards high traffic areas that security personnel will be able to see. 
+### Surveillance
+1. CCTVs
+ * Cameras use Charged-Coupled Devices (CCD) which convert light into electric signal used for screens and recording devices. (Depth of Field: portion of area in focus on monitor size of lens + size of lens opening + object distance)
+ * CCTV Irises: controls amount of light (manual vs. auto)
+ * CCTV Cameras: fixed mount vs. Pan-Tilt-Zoom (PTZ)
+### Intrusion Detection System (IDS)
+* Detects changes in light, sound, vibrations, motion, temperature, RF
+1. Electro-Mechanical Systems: change or break in a circuit (windows, pressure mats)
+2. Volumetric Systems: more sensitive to environmental changes (photometric: changes in light beams, passive IR: heat waves, accoustical, vibration, wave-pattern: micro, ultrasonic, low frequency, proximity: magnetic fields)
