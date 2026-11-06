@@ -112,7 +112,7 @@
  * Tap Mode: Watches via Tap Device
  * In-line Mode: Placed in front of network traffic and watches (use two in-line devices)
 
-
+[Firewall Lab](https://docs.google.com/document/d/1CumLQsdOkicXo__83RQg1kgX1cHp_TuwHoZ_AJ25Njc/edit?usp=drive_link)
 
 
 
