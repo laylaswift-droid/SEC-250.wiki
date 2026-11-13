@@ -108,4 +108,32 @@
  * Authority to Process Personally Identifiable Information (Data tagging + Automation)
  * Systems of Records and Privacy Notices
  * Specific Categories of Personally Identifiable Information
-16. 
+16. Risk Assessment (RA) manages:
+ * Dynamic Threat Awareness
+ * Predictive cyber attacks
+ * Vulnerability scanning
+ * Breadth and depth of coverage
+ * Risk response
+ * Criticality analysis
+ * Threat hunting
+17. System & Services Acquisition (SA) manages:
+ * Allocation of Resources
+ * System Development Life Cycle
+ * System Documentation
+ * Developer Security Privacy Architecture and Design
+18. System & Communications Protection (SC) manages:
+ * Denial-of-Service Protection
+ * Boundary Protection
+ * Transmission Confidentiality and Integrity
+ * Decoys
+19. System and Information Integrity (SI) manages:
+ * System Monitoring (system-wide IDS, Wireless IDS, Indicators of compromise)
+ * Software, Firmware, and Information Integrity (Centrally managed integrity tools, Firmware verification and protection)
+20. Supply Chain Risk Management (SR) manages:
+ * Supply chain controls and processes
+ * Provenance
+ * Supplier assessments and reviews
+ * Tamper resistance and detection
+ * Component authenticity and disposal
+
+* [Controls](
