@@ -105,3 +105,6 @@
 * Detects changes in light, sound, vibrations, motion, temperature, RF
 1. Electro-Mechanical Systems: change or break in a circuit (windows, pressure mats)
 2. Volumetric Systems: more sensitive to environmental changes (photometric: changes in light beams, passive IR: heat waves, accoustical, vibration, wave-pattern: micro, ultrasonic, low frequency, proximity: magnetic fields)
+
+* [Physical Vuln Lab](
+* [Physical Security with Deviant](
