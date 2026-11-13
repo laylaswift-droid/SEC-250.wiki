@@ -75,7 +75,7 @@
 2. VPNs are useful for working remotely, traveling, or for privacy.
 3. VPNs can also be used inside another VPN to make the connection even more secure, but at the cost of network speed.
 
-* [VPN Lab](
+* [VPN Lab](https://docs.google.com/document/d/1GCd5t83DEV0vnE_Z65EodbZtfUDHJgqa6w1m2FQIoJU/edit?usp=drive_link)
 * [WireGuard Survey](https://docs.google.com/document/d/1TdKhINBunzq-oDkGKEsgjLMrE5Oyj7sP8fTAVvogWqE/edit?usp=drive_link)
 
 
