@@ -106,5 +106,5 @@
 1. Electro-Mechanical Systems: change or break in a circuit (windows, pressure mats)
 2. Volumetric Systems: more sensitive to environmental changes (photometric: changes in light beams, passive IR: heat waves, accoustical, vibration, wave-pattern: micro, ultrasonic, low frequency, proximity: magnetic fields)
 
-* [Physical Vuln Lab](
-* [Physical Security with Deviant](
+* [Physical Vuln Lab](https://docs.google.com/document/d/1_UlXDJTNCwP8mYWOe09oKgMrbM-HRpdvvhYbg1fgyU4/edit?usp=drive_link)
+* [Physical Security with Deviant](https://docs.google.com/document/d/1t1rYWAMZan4phDWhSKsoUqDa06XRCtjPwUsdxIlRl5w/edit?usp=drive_link)
