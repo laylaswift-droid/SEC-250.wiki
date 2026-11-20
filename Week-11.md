@@ -100,3 +100,4 @@
  * SEE SLIDE 18 + FROM MOD 11 [Mod 11](https://docs.google.com/presentation/d/1liCByKUqJXd6VRgxxvJAJpdto9IgF9bLBmHqOvHJOMA/edit?slide=id.g3cb2af504d6_1_62#slide=id.g3cb2af504d6_1_62)
  * Cloud Security: Cloud apps/data require lots of trust, privacy, and Service Level Agreements (SLAs) 
 (patching & hardening, encryption, logging & auditing, access controls, internet facing apps)
+[Intro to AWS Lab](https://docs.google.com/document/d/1l-rv9Q1tbXgMpsP808QifltTf38HXcMOMfd3N-HdlcM/edit?usp=drive_link)
